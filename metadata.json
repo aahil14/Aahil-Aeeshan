@@ -1,0 +1,7 @@
+{
+  "name": "X Ray Wala Pakistan",
+  "description": "An AI-powered X-ray analysis assistant supporting English and Urdu languages, providing instant clinical insights and anomaly detection.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
